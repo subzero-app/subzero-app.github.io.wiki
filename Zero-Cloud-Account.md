@@ -1,5 +1,7 @@
 ```
-NOTE: As of December 25, 2026 -- Both US and EU endpoints time out on sign-ups, so there is no way to create a new account. This affects the official Zero App too (since it is a server side issue).
+NOTE: As of December 25, 2026 -- Both US and EU endpoints time out on sign-ups,
+so there is no way to create a new account. This affects the official Zero App
+too (since it is a server side issue).
 ```
 Do you need to sign-in to Zero Cloud platform?
 
